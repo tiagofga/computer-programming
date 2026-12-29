@@ -1,0 +1,10 @@
+site_name: Programação de Computadores
+site_url: https://prog.tiagofga.com.br/
+site_author: Tiago Alves de Oliveira
+repo_url: https://github.com/tiagofga/computer-programming
+theme:
+  name: readthedocs
+  locale: pt_BR
+strict: true
+nav:
+  - Início: index.md
