@@ -1,10 +1,37 @@
 site_name: Programação de Computadores
+site_description: Livro digital e materiais didáticos de programação em C
 site_url: https://prog.tiagofga.com.br/
 site_author: Tiago Alves de Oliveira
 repo_url: https://github.com/tiagofga/computer-programming
+repo_name: GitHub
+strict: true
 theme:
   name: readthedocs
   locale: pt_BR
-strict: true
+  navigation_depth: 2
+  titles_only: true
+  collapse_navigation: true
+  sticky_navigation: false
+markdown_extensions:
+  - md_in_html
+extra_css:
+  - mermaid.css
+  - site.css
+extra_javascript:
+  - site-theme.js
+  - mermaid-init.js
 nav:
   - Início: index.md
+  - Disciplinas:
+      - PC: disciplinas/pc/index.md
+      - Laboratório PC: disciplinas/lab-pc/index.md
+      - IPC: disciplinas/ipc/index.md
+      - Laboratório IPC: disciplinas/lab-ipc/index.md
+  - Livro: livro/index.md
+  - Padrões editoriais:
+      - Documentação: ModeloDocumentacao.md
+      - Aula: ModeloAula.md
+      - Laboratório: ModeloLaboratorio.md
+      - Estudo guiado: ModeloEstudoGuiado.md
+      - Exercícios: ModeloExercicios.md
+  - English: en/index.md
