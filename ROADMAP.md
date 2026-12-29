@@ -110,6 +110,10 @@ Para cada tópico, revisar material existente antes de criar novos arquivos; ver
 
 Janeiro: v0.1–0.2; fevereiro: v0.3 e primeiros laboratórios; março: v0.4; abril: v0.5; maio: v0.6–0.7; junho: v0.8–0.9; julho: v1.0 após revisão. Manter material duas semanas à frente das aulas. Metas não são datas oficiais de release.
 
+## Padrão editorial permanente
+
+Adotar o [modelo de documentação](docs/ModeloDocumentacao.md) como referência normativa para capítulos, notas e revisão. Os modelos de [aula](docs/ModeloAula.md), [laboratório](docs/ModeloLaboratorio.md), [estudo guiado](docs/ModeloEstudoGuiado.md) e [exercícios](docs/ModeloExercicios.md) complementam o padrão. O livro digital deve permitir estudo autônomo, com profundidade superior à síntese das aulas; distinguir essencial, complementar e aprofundamento. A carga curricular não limita o livro. As metas editoriais são orientativas, não quotas. Aplicar os critérios de [contribuição](CONTRIBUTING.md) em cada PR de conteúdo.
+
 ## Estado inicial
 
 - [x] Repositório e branch main configurados.
