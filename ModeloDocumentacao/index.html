@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="pt_BR" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="author" content="Tiago Alves de Oliveira" /><link rel="canonical" href="https://prog.tiagofga.com.br/ModeloDocumentacao/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Documentação - Programação de Computadores</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../mermaid.css" rel="stylesheet" />
+        <link href="../site.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Documenta\u00e7\u00e3o";
+        var mkdocs_page_input_path = "ModeloDocumentacao.md";
+        var mkdocs_page_url = "/ModeloDocumentacao/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Programação de Computadores
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Início</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Disciplinas</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../disciplinas/pc/">PC</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../disciplinas/lab-pc/">Laboratório PC</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../disciplinas/ipc/">IPC</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../disciplinas/lab-ipc/">Laboratório IPC</a>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../livro/">Livro</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Padrões editoriais</span></p>
+              <ul class="current">
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Documentação</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ModeloAula/">Aula</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ModeloLaboratorio/">Laboratório</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ModeloEstudoGuiado/">Estudo guiado</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ModeloExercicios/">Exercícios</a>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../en/">English</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Programação de Computadores</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Padrões editoriais</li>
+      <li class="breadcrumb-item active">Documentação</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/tiagofga/computer-programming/edit/master/docs/ModeloDocumentacao.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="modelo-de-documentacao-e-profundidade-editorial">Modelo de documentação e profundidade editorial</h1>
+<p><strong>Português</strong> | Versão inglesa a produzir na etapa de internacionalização.</p>
+<h2 id="proposito">Propósito</h2>
+<p>Construir um livro digital universitário de programação em C para estudo autônomo e apoio a PC e IPC. Preservar o rigor técnico do <a href="https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/main/docs/ModeloDocumentacao.md">modelo AEDS</a>, ampliando a explicação dos fundamentos para iniciantes. Separar livro de referência, aulas, notas, estudos guiados, laboratórios e exercícios. Não presumir conhecimento de C antes de ensiná-lo.</p>
+<h2 id="estrutura-de-capitulo">Estrutura de capítulo</h2>
+<ol>
+<li>Objetivos observáveis de aprendizagem.</li>
+<li>Pré-requisitos e links para capítulos anteriores.</li>
+<li>Contextualização e motivação.</li>
+<li>Fundamentação teórica: definições, propriedades, hipóteses e exemplos.</li>
+<li>Sintaxe e semântica em C, explicando cada construção nova.</li>
+<li>Representação visual: fluxo, estados, memória e diagramas quando pertinentes.</li>
+<li>Exemplos resolvidos, do simples ao integrado, com código completo e saída esperada.</li>
+<li>Rastreamento manual: valores, condições, chamadas e estados.</li>
+<li>Erros comuns: causa, consequência, diagnóstico e correção.</li>
+<li>Boas práticas: legibilidade, portabilidade, contratos, limites e segurança.</li>
+<li>Exercícios e testes: casos normais, limites e falhas.</li>
+<li>Aprofundamento e conexões com AEDS.</li>
+<li>Referências bibliográficas verificáveis.</li>
+</ol>
+<p>Adaptar seções à natureza do tema; não criar conteúdo artificial para preencher uma estrutura. Em módulos de estruturas de dados, explicitar representação, operações, invariantes, contratos e custo qualitativo; remeter análise formal ao AEDS.</p>
+<h2 id="niveis-de-conteudo">Níveis de conteúdo</h2>
+<ul>
+<li><strong>Essencial:</strong> objetivos curriculares, pré-requisitos ensinados, implementação autônoma e avaliação possível.</li>
+<li><strong>Complementar:</strong> aplicações, variações e boas práticas que ampliam a compreensão.</li>
+<li><strong>Aprofundamento:</strong> detalhes avançados da linguagem, implementação e conexões com disciplinas posteriores. Não exigir em avaliação sem ensino explícito e comunicação prévia.</li>
+</ul>
+<p>Identificar os níveis em títulos ou marcadores textuais, sem depender apenas de cores. A profundidade do livro não se limita às 60 aulas teóricas e 30 práticas de cada percurso.</p>
+<h2 id="matriz-de-profundidade">Matriz de profundidade</h2>
+<table>
+<thead>
+<tr>
+<th>Tema</th>
+<th>Essencial</th>
+<th>Complementar e aprofundamento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Computação e algoritmos</td>
+<td>Processamento, memória, decomposição, pseudocódigo, fluxogramas e rastreamento</td>
+<td>Representação binária e arquitetura básica</td>
+</tr>
+<tr>
+<td>Lógica e booleanos</td>
+<td>Tabelas-verdade, equivalências, propriedades e aplicação em C</td>
+<td>Simplificação e circuitos como conexão</td>
+</tr>
+<tr>
+<td>Tipos e operadores</td>
+<td>Tipos, limites, conversões, precedência, associatividade, precisão e overflow</td>
+<td>Promoções e representação em maior detalhe</td>
+</tr>
+<tr>
+<td>Entrada e saída</td>
+<td>Formatação, leitura, retorno e validação</td>
+<td>Estratégias robustas de parsing</td>
+</tr>
+<tr>
+<td>Condicionais e laços</td>
+<td>Aninhamento, contadores, acumuladores, sentinelas, parada e testes</td>
+<td>Invariantes informais e custo</td>
+</tr>
+<tr>
+<td>Funções</td>
+<td>Escopo, protótipos, retorno, passagem por valor e endereço após ponteiros</td>
+<td>Organização de interfaces e contratos</td>
+</tr>
+<tr>
+<td>Recursão</td>
+<td>Caso-base, progresso, pilha de chamadas e exemplos simples</td>
+<td>Comparação com iteração e custo</td>
+</tr>
+<tr>
+<td>Vetores, strings e matrizes</td>
+<td>Percurso, busca linear, limites, terminador nulo, operações e funções</td>
+<td>Ordenação elementar e representações alternativas</td>
+</tr>
+<tr>
+<td>Ponteiros</td>
+<td>Endereços, indireção, NULL, arrays, tempo de vida e passagem por endereço</td>
+<td>Aritmética, const, void *, ponteiros duplos e para funções, GDB</td>
+</tr>
+<tr>
+<td>Structs e modularização</td>
+<td>Registros, typedef, composição, headers, compilação separada</td>
+<td>Organização de projetos e interfaces opacas</td>
+</tr>
+<tr>
+<td>Arquivos</td>
+<td>Texto, persistência, leitura/escrita, erros e fechamento</td>
+<td>Binários, portabilidade e formatos</td>
+</tr>
+<tr>
+<td>Memória dinâmica</td>
+<td>malloc, calloc, realloc, free, falhas, propriedade, vazamentos e acessos inválidos</td>
+<td>Matrizes dinâmicas e estratégias de redimensionamento</td>
+</tr>
+<tr>
+<td>TAD, listas, pilhas e filas</td>
+<td>Operações essenciais, representação, casos vazios e liberação</td>
+<td>Comparação de implementações e links para AEDS</td>
+</tr>
+<tr>
+<td>Complexidade</td>
+<td>Contagem intuitiva de operações e crescimento</td>
+<td>Notação assintótica e análise formal no AEDS</td>
+</tr>
+</tbody>
+</table>
+<p>Ponteiros, funções, strings, arquivos e memória dinâmica exigem explicações especialmente cuidadosas. Árvores, grafos, hashing e algoritmos avançados não são exigências do percurso introdutório.</p>
+<h2 id="metas-editoriais-orientativas">Metas editoriais orientativas</h2>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th style="text-align: right;">Palavras sugeridas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Capítulo</td>
+<td style="text-align: right;">2.500–5.000</td>
+</tr>
+<tr>
+<td>Capítulo complexo</td>
+<td style="text-align: right;">4.000–7.000</td>
+</tr>
+<tr>
+<td>Notas de aula</td>
+<td style="text-align: right;">1.200–2.500</td>
+</tr>
+<tr>
+<td>Roteiro de aula</td>
+<td style="text-align: right;">500–1.000</td>
+</tr>
+<tr>
+<td>Estudo guiado</td>
+<td style="text-align: right;">600–1.200</td>
+</tr>
+<tr>
+<td>Laboratório</td>
+<td style="text-align: right;">800–1.500</td>
+</tr>
+</tbody>
+</table>
+<p>Por capítulo, quando pertinente: 4–8 objetivos, 5–10 exemplos C (3–5 resolvidos passo a passo), 2–5 diagramas, 2–4 rastreamentos, 3–6 erros discutidos, 5–10 exercícios básicos, 5–10 intermediários, 2–5 desafios e 2–5 referências. São metas flexíveis, não critérios mecânicos de aprovação. Evitar redundância, diagramas decorativos e referências inventadas.</p>
+<h2 id="validacao-tecnica-e-editorial">Validação técnica e editorial</h2>
+<p>Usar C17 como referência proposta; exemplos completos devem compilar com GCC e Clang, avisos habilitados, e ser testados. Aplicar ASan/UBSan quando pertinente. Não pressupor que código sem avisos esteja correto. Explicar comportamento indefinido sem executá-lo como exemplo válido. Diagramas Mermaid devem ter descrição textual e acessibilidade; SVG com texto alternativo. Manter equivalência PT/EN quando traduzido, links cruzados e build MkDocs estrito. Não publicar testes ocultos ou soluções de avaliações.</p>
+<h2 id="revisao-de-materiais-existentes">Revisão de materiais existentes</h2>
+<p>Inventariar antes de reescrever; registrar origem, licença, tópico, pré-requisitos, nível, lacunas, exemplos e decisão de reaproveitamento. Revisar por seção e confrontar código com testes. A aprovação exige correção, clareza, progressão, aderência curricular e autonomia do leitor, não apenas extensão.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../livro/" class="btn btn-neutral float-left" title="Livro"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../ModeloAula/" class="btn btn-neutral float-right" title="Aula">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tiagofga/computer-programming" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../livro/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../ModeloAula/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../site-theme.js"></script>
+      <script src="../mermaid-init.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(false);
+        });
+    </script>
+
+</body>
+</html>
